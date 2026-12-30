@@ -1,6 +1,6 @@
 # ServiceNow Portfolio
 
-Self-directed ServiceNow work on a Personal Developer Instance (Australia release). No production users.
+Self-directed ServiceNow work on a Personal Developer Instance (Australia release). 
 
 | Project | Status |
 |---|---|
